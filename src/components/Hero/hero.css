@@ -137,10 +137,6 @@
   object-fit: cover;
 }
 
-.emoji {
-  font-size: clamp(100px, 15vw, 170px);
-}
-
 @keyframes blink {
   50% { opacity: 0; }
 }

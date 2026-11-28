@@ -80,10 +80,9 @@ function Hero() {
         </div>
       </div>
 
-      {/* TODO: trocar o emoji por uma foto sua (ex.: <img src="/foto.jpg" alt="Thiago Felix" />) */}
       <div className="hero-image">
         <div className="circle">
-          <span className="emoji" role="img" aria-label="Desenvolvedor no computador">👨‍💻</span>
+          <img src="/thiago.webp" alt="Foto de Thiago Felix" width="1000" height="1000" fetchpriority="high" />
         </div>
       </div>
     </section>
