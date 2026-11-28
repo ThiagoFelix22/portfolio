@@ -19,10 +19,10 @@ const projects = [
   {
     title: 'Carrinho E-commerce',
     description:
-      'Mini loja virtual com listagem de produtos, página de detalhes e carrinho com quantidade e total calculados, usando Context API e uma API REST simulada com JSON Server.',
+      'Mini loja virtual com listagem de produtos, página de detalhes e carrinho com quantidade e total calculados, usando Context API para o estado global.',
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Context API', 'React Router'],
     image: '/carrinho.webp',
-    demo: '',
+    demo: 'https://carrinho-ecommerce-woad.vercel.app/',
     code: GITHUB_REPO + 'carrinho-ecommerce',
   },
   {
@@ -31,7 +31,7 @@ const projects = [
       'Lista as maiores criptomoedas com dados da API da CoinGecko, com busca, botão de carregar mais e página de detalhes com preço, valor de mercado e variação em 24h.',
     tags: ['React', 'TypeScript', 'API REST', 'React Router', 'CSS Modules'],
     image: '/cripto.webp',
-    demo: '',
+    demo: 'https://criptomoedas-livid.vercel.app/',
     code: GITHUB_REPO + 'Criptomoedas',
   },
   {
@@ -40,7 +40,7 @@ const projects = [
       'Mostra os filmes em cartaz pela API do TMDB, com página de detalhes, link para o trailer e lista de favoritos salva no navegador.',
     tags: ['React', 'JavaScript', 'Axios', 'React Router', 'API REST'],
     image: '/filmes.webp',
-    demo: '',
+    demo: 'https://filmes-chi-topaz.vercel.app/',
     code: GITHUB_REPO + 'Filmes',
   },
 ]
