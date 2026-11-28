@@ -13,7 +13,7 @@ const projects = [
       'Agenda de atendimentos para barbearias: escolha data, horário livre e cliente, e veja o dia organizado em manhã, tarde e noite. Os agendamentos ficam salvos no navegador.',
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Zustand', 'date-fns'],
     image: '/hairday.webp',
-    demo: '',
+    demo: 'https://hair-day-challenge-solution.vercel.app/',
     code: GITHUB_REPO + 'HairDay',
   },
   {
